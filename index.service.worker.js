@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798512804|9646279';
+const CACHE_VERSION = '1798567081|23670009';
 /** @type {string} */
 const CACHE_PREFIX = 'Dolsmity Online-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
